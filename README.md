@@ -5,7 +5,7 @@
 A make.fun entry: one line, 1–280 characters, written from the fridge's
 point of view — its funniest complaint about its owner.
 
-- Bounty: https://make.fun/bounty/u-quiet-lynx-81-4630-your-fridge-s-funniest-one-line-8448308e
+- Bounty: [Your Fridge's Funniest One-Line Complaint About You](https://make.fun/bounty/u-quiet-lynx-81-4630-your-fridge-s-funniest-one-line-8448308e)
 
 ## The entry
 
